@@ -8,8 +8,8 @@ manifest:
       url-base: https://github.com/carrefinho     
     - name: caksoylar                             
       url-base: https://github.com/caksoylar      
-    - name: janpfischer
-      url-base: https://github.com/janpfischer
+    - name: prospector
+      url-base: https://github.com/t-ogura
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -20,8 +20,9 @@ manifest:
     - name: zmk-rgbled-widget                
       remote: caksoylar                     
       revision: main                       
-    - name: zmk-dongle-screen
-      remote: janpfischer
-      revision: main
+    - name: prospector-zmk-module
+      remote: prospector
+      revision: v1.1.1
+      path: modules/prospector-zmk-module
   self:
     path: config
